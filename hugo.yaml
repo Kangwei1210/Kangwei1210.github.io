@@ -1,0 +1,25 @@
+baseURL: "https://kangwei1210.github.io/"
+languageCode: en-us
+title: "Kangwei's Log"
+theme: PaperMod
+
+params:
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowToc: true
+  ShowCodeCopyButtons: true
+  homeInfoParams:
+    Title: "👋 Welcome to Kangwei's Log"
+    Content: "Notes on AI and what I'm learning."
+  socialIcons:
+    - name: github
+      url: "https://github.com/Kangwei1210"
+
+menu:
+  main:
+    - { name: Posts,  url: /posts/,  weight: 1 }
+    - { name: Tags,   url: /tags/,   weight: 2 }
+    - { name: Search, url: /search/, weight: 3 }
+
+outputs:
+  home: [HTML, RSS, JSON]
