@@ -1,0 +1,22 @@
+/* Claude-doc-style typography: warm serif reading font */
+:root {
+  --claude-serif: "Source Serif 4", "Tiempos Text", Georgia, "Times New Roman", serif;
+  --claude-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+body {
+  font-family: var(--claude-serif);
+  font-size: 17.5px;
+  line-height: 1.7;
+  letter-spacing: 0;
+  -webkit-font-smoothing: antialiased;
+}
+.post-content { font-size: 1.05rem; line-height: 1.75; }
+h1, h2, h3, h4, h5, h6,
+.post-title, .entry-header h2, .first-entry .entry-header h1, .logo a {
+  font-family: var(--claude-serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+code, pre, kbd, .post-content code, .post-content pre code {
+  font-family: var(--claude-mono);
+}
